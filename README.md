@@ -1,8 +1,8 @@
 # Develocity OSS instance reports
 
 Reports on recurring build and test failures and avoidable build cache misses for
-open-source Develocity instances. Each run adds its reports here; earlier reports
-stay, so the site keeps the history of every instance.
+open-source Develocity instances. The site keeps the last 2 runs of each
+instance; older reports are removed.
 
 Browse them at https://cdsap.github.io/dv-oss-instances-report/.
 
